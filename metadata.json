@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "Intelligent Career Development and Job Recommendation Platform with AI resume analysis, semantic job matching, skill-gap roadmaps, and role-based recruitment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
